@@ -101,3 +101,7 @@ agentmail <command> --arg @data://file.txt
 ## Documentation
 
 [docs.agentmail.to](https://docs.agentmail.to)
+
+## Contributing
+
+We welcome contributions! Please feel free to submit a Pull Request or open an issue for bug reports and feature suggestions.
