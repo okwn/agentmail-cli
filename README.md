@@ -101,3 +101,5 @@ agentmail <command> --arg @data://file.txt
 ## Documentation
 
 [docs.agentmail.to](https://docs.agentmail.to)
+
+- Documentation updated for clarity
