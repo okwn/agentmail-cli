@@ -104,3 +104,6 @@ agentmail <command> --arg @data://file.txt
 
 ## Contributing
 PRs welcome!
+
+<!-- Contributor: Arvuno - documentation update -->
+
